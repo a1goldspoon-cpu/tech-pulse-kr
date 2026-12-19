@@ -2,21 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/about.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/privacy.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=faa-smart-ai-whistleblower</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=1password-linux-device-breach</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=mitnc-no-claude-license</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=nine-pbs-50tb-cloud-recovery</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=xteink-x4-classic-review</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=gemini-helium</loc>
