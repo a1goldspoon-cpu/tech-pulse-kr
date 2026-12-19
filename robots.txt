@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a1goldspoon-cpu.github.io/tech-pulse-kr/sitemap.xml

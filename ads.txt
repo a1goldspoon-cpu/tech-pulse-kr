@@ -1,0 +1,6 @@
+# ads.txt — 테크펄스 (Tech Pulse KR)
+# Google AdSense 승인을 받은 뒤 아래 주석을 해제하고,
+# pub-0000000000000000 부분을 본인 게시자 ID(ca-pub-... 의 pub-... 값)로 바꾸세요.
+# 예) google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0
+#
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
