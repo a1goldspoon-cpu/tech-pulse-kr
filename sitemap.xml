@@ -2,21 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/about.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/privacy.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=anthropic-opus-5-6-safeguards-backlash</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=house-chip-export-bill-nvidia-downgrade</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=google-ai-search-fewer-clicks-admission</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=google-antigravity-mobile-android-ios</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=samsung-exynos-2700-2nm</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=starship-flight-16-double-catch</loc>
