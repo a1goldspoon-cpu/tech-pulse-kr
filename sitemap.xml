@@ -2,21 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/about.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/privacy.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=altman-federal-ai-agency</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=cloudflare-ai-attack-response-3000</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=nvidia-noca-computer-use-agent</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=tesla-cybercab-first-private-delivery</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=zhipu-glm-5-4-open-weights</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=anthropic-opus-5-6-safeguards-backlash</loc>
