@@ -2,21 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/about.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/privacy.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=claude-desktop-umber-finch-device-check</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=ansible-galaxy-registry-breach</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=starlink-dish-remote-root-exploit</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=linux-man-pages-maintenance-halt</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=nothing-phone-4c-launch-india</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=sha512-37-38-step-collisions</loc>
