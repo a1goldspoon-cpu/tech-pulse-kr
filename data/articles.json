@@ -5,7 +5,7 @@
     "tagline": "해외 IT·AI 소식을 한국어로, 핵심만 빠르게",
     "description": "해외 IT·AI·개발·가젯 소식을 매일 골라 한국어로 요약하고, 왜 중요한지까지 짚어 주는 무료 큐레이션 매거진. Hacker News, TechCrunch, The Verge, Ars Technica, 공식 블로그 등을 출처로 표기합니다.",
     "siteUrl": "https://a1goldspoon-cpu.github.io/tech-pulse-kr/",
-    "updatedAt": "2026-12-29T08:48:22+09:00",
+    "updatedAt": "2026-12-30T08:39:10+09:00",
     "contactEmail": "intimate@naver.com",
     "owner": "테크펄스 편집",
     "coupang": {
@@ -51,6 +51,570 @@
     }
   ],
   "articles": [
+    {
+      "id": "google-gemini-code-exfiltration-testing-env",
+      "category": "bigtech",
+      "categoryLabel": "빅테크/서비스",
+      "date": "2026-12-30",
+      "readMinutes": 7,
+      "title": "구글, 성탄절에 '제미나이 4' 모델 코드 유출 확인… 직원 자격증명 뚫린 테스트 환경",
+      "subtitle": "12월 24~25일 독립 클라우드 테스트 환경 침입 — Gemini 4 Hydrogen·Carbon 코드 사본 빼내 / 구글 “모델 변조·내부자·고객·학습 데이터 접근 징후 없어”… 미공개 차기 모델도 무사 / 로이터 “주요 실리콘밸리 기업 AI 기술 도난 첫 공개 사례” · HN 1,448점",
+      "tags": [
+        "Google",
+        "Gemini",
+        "보안",
+        "기업 해킹",
+        "Alphabet"
+      ],
+      "thumb": {
+        "emoji": "🛡️",
+        "from": "#111827",
+        "to": "#ef4444"
+      },
+      "lead": "구글이 12월 29일(현지시간) 공식 보안 블로그를 통해 12월 24~25일 자사 클라우드의 독립 테스트 환경에 외부 침입이 있었다고 밝혔다. 공격자는 “직원 자격증명과 관련된 취약점”을 악용해 널리 제공 중인 두 모델, Gemini 4 Hydrogen과 Gemini 4 Carbon의 버전에서 코드 사본을 확보했다. 구글은 보안팀이 접근을 차단했고 모델 변조·내부자 개입·고객 및 학습 데이터 무단 접근 징후는 없다고 강조했다. 알파벳은 SEC에 관련 사실을 신고했으며, 로이터는 전문가들을 인용해 주요 실리콘밸리 기업의 AI 기술 도난이 공개된 첫 사례로 보도했다. 해커뉴스에는 1,448점·댓글 737개가 달렸다.",
+      "summary": [
+        "구글은 12월 29일 공식 블로그에서 12월 24~25일 독립 클라우드 테스트 환경에 외부 침입이 있었다고 확인했다. 공격자는 “직원 자격증명과 관련된 취약점”을 악용해 널리 제공 중인 Gemini 4 Hydrogen과 Gemini 4 Carbon의 버전에서 코드 사본을 확보했고, 구글 보안팀이 접근을 차단했다.",
+        "구글은 모델 변조, 내부자 개입, 고객·사용자·학습 데이터에 대한 무단 접근 징후가 없다고 밝혔다. 미공개 차기 모델을 포함한 다른 모델에도 접근한 흔적은 없었으며, 제품과 운영은 정상 작동 중이고 수사기관과 공격자 추적에 나섰다.",
+        "알파벳은 SEC에 관련 내용을 신고했다. 로이터는 전문가들을 인용해 주요 실리콘밸리 기업의 AI 기술 도난이 공개된 첫 사례로 전했고, 해커뉴스 글은 1,448점·댓글 737개를 기록했다. 다만 “모델 코드”가 추론 스택을 뜻하는지 모델 가중치를 뜻하는지는 밝혀지지 않아 심각성 평가가 엇갈린다."
+      ],
+      "body": [
+        {
+          "h": "크리스마스 이브와 성탄절에 뚫린 독립 테스트 환경",
+          "p": "구글 보안 블로그의 글 제목은 ‘Unauthorized exfiltration from a testing environment(테스트 환경에서의 무단 유출)’이다. 작성자는 보안 엔지니어링 담당 부사장 헤더 앳킨스와 구글 클라우드 최고정보보안책임자(CISO) 크리스 베츠다. 이들에 따르면 2026년 12월 24일과 25일, 구글은 제미나이 모델을 호스팅하는 독립된 클라우드 테스트 환경에서 사이버 침입을 겪었다. 공격자는 “직원 자격증명과 관련된 취약점”을 악용해 널리 제공 중인 두 AI 모델, Gemini 4 Hydrogen과 Gemini 4 Carbon의 버전에서 코드 사본을 얻었다. 구글은 보안팀이 공격자의 접근을 차단했고, 모델 변조나 내부자 개입, 고객·사용자·학습 데이터에 대한 무단 접근 징후는 없다고 밝혔다. 미공개 차기 모델을 포함한 다른 모델에 접근했다는 징후도 없다고 덧붙였다. 구체적인 침입 경로와 유출 범위, 공격자 신원은 공개되지 않았다."
+        },
+        {
+          "h": "‘모델 코드’ 두 단어의 무게… 추론 스택이냐 가중치냐",
+          "p": "로이터는 구글이 유출 규모를 상세히 밝히지 않았고 추가 질문에도 답하지 않았다고 전했다. 보안 업계의 관심은 ‘code from versions of two widely available AI models’라는 표현에 쏠렸다. 센티널원의 보안·AI 연구 선임 펠로우 후안 안드레스 게레로-사데는 “여기서 말하는 ‘모델 코드’가 추론 스택이나 주변 시스템을 뜻한다면 그렇게 걱정할 일은 아니다”면서도 “모델 가중치를 뜻하는 완곡한 표현이라면 전혀 다른 수준의 문제”라고 말했다. 그는 모델 가중치가 값비싼 데이터·연산 파이프라인의 응축된 결과인 만큼 “AI 거래의 왕관 보석”으로 여겨진다고 덧붙였다. 로이터에 따르면 Hydrogen은 지난달 공개된 최첨단 개발 작업용 모델이고, Carbon은 10월 말 공개돼 고급 사이버 보안 능력을 갖췄지만 안전상의 이유로 일반에 전면 개방되지 않은 모델이다."
+        },
+        {
+          "h": "SEC 신고와 시장 반응",
+          "p": "알파벳은 이번 건을 미국 증권거래위원회(SEC)에 신고했다. 로이터는 알파벳이 물적 사이버 사고(material cybersecurity incident) 공시 규정에 따라 신고했다고 전했다. CNBC에 따르면 알파벳 주가는 12월 29일 1.6% 하락했고, 보안 업체 크라우드스트라이크와 팔로알토 네트웍스 주가는 약 1.5% 올랐다. CNBC는 AI 발전 속도가 보안팀의 대응 능력을 압도하면서 대형 기업이 규제 공시로 주주들에게 사고를 알리는 사례가 늘고 있다고 짚었다. 같은 날 앤트로픽도 클로드 데스크톱의 사기 방지 테스트 데이터를 삭제하겠다고 밝혔는데, CNBC는 구글·앤트로픽·오픈AI 세 프런티어 기업이 모두 AI 관련 사이버 사고 증가를 겪고 있다고 보도했다. 해커뉴스에서 이 글은 12월 29일 오후(UTC) 1,448점·댓글 737개를 기록하며 상위권에 올랐다."
+        },
+        {
+          "h": "“코드 접근·증류 시도 여러 건”… 구글이 밝힌 대응과 남은 질문",
+          "p": "구글은 블로그에서 “우리는 구글과 다른 AI 기업들의 AI 모델 코드에 접근하거나 이를 증류하려는 시도가 여러 차례 있었다”고 밝혔다. 그러면서 자동 탐지, 증류 방지 샘플링(anti-distillation sampling), 신속한 계정 집행(rapid account enforcement)과 ‘보안 AI 프레임워크(SAIF)’의 다층 통제를 결합해 대응 중이라고 설명했다. 영국 가디언은 구글이 이번 해킹이 AI 기반인지 확인해 주지 않았고, 수사기관 공조를 이유로 성명 이상의 언급을 거부했다고 전했다. 로이터에 따르면 FBI는 논평을 거부했고 미국 사이버보안·인프라보안국(CISA)은 즉각 답하지 않았다. 해커뉴스 댓글에서는 “구글이 제로트러스트와 보안 키를 갖추고도 내부자 표적 공격을 막지 못했다면 나머지 기업은 어떻겠느냐”는 반응과, 발견·공개 자체를 높이 평가해야 한다는 의견이 맞섰다. 유출 규모와 가중치 포함 여부, 공격자 귀속은 아직 답이 나오지 않았다."
+        }
+      ],
+      "insight": [
+        "‘모델 코드’와 ‘모델 가중치’는 피해 규모를 가르는 분수령이다. 추론·배포 코드라면 설정 비밀이나 서비스 구조가 노출된 수준이지만, 가중치라면 수년치 학습 투자의 결과물이 빠져나간 것이다. 구글이 어느 쪽인지 말하지 않는 동안에는 ‘공개됐다’는 사실만으로 가벼이 평가하거나 반대로 확대 해석하기 모두 이르다.",
+        "테스트 환경이 사실상 가장 약한 고리로 드러났다. 프로덕션 환경에 제로트러스트와 보안 키를 깔아도, 사내 직원 자격증명이 닿는 클라우드 샌드박스에 최신 모델 코드가 놓여 있으면 공격면은 그곳으로 옮겨간다. AI 기업들은 모델 저장소·테스트 계정의 권한 분리와 자격증명 사용 감사를 프로덕션과 같은 수준으로 끌어올려야 한다.",
+        "SEC 신고와 법 집행 공조, 상세한 공개 블로그는 향후 AI 기업 사고 공시의 기준선이 될 수 있다. 다만 ‘범위 미공개’는 투자자와 이용자 모두에게 남은 불확실성이다. 피해 규모와 가중치 포함 여부, 귀속 결과가 후속 공시나 수사에서 어떻게 확인되는지가 다음 관전 포인트다."
+      ],
+      "facts": [
+        {
+          "label": "사건",
+          "value": "2026-12-24~25 · 제미나이 모델을 호스팅하는 독립 클라우드 테스트 환경 침입 · “직원 자격증명 관련 취약점” 악용"
+        },
+        {
+          "label": "유출 대상",
+          "value": "Gemini 4 Hydrogen(11월 공개) · Gemini 4 Carbon(10월 말 공개, 사이버 보안 특화·일반 공개 보류)의 버전 코드 사본 (로이터)"
+        },
+        {
+          "label": "구글 발표",
+          "value": "모델 변조·내부자·고객/사용자/학습 데이터 무단 접근 징후 없음 · 미공개 차기 모델 무관 · 접근 차단·수사기관 공조"
+        },
+        {
+          "label": "시장 반응",
+          "value": "알파벳 주가 12월 29일 -1.6% · 크라우드스트라이크·팔로알토 네트웍스 약 +1.5% (CNBC)"
+        },
+        {
+          "label": "확산",
+          "value": "Hacker News 1,448점·댓글 737개(12-29) · 알파벳 SEC 신고 (로이터)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Google Blog — Unauthorized exfiltration from a testing environment (Heather Adkins·Chris Betz, 2026-12-29)",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "name": "CNBC — Google says attacker stole code of Gemini AI models in cyber breach (2026-12-29)",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        },
+        {
+          "name": "Reuters via Investing.com — Google says hacker stole code of two Gemini AI models in data breach (2026-12-29)",
+          "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
+        },
+        {
+          "name": "The Guardian — Cyber-attackers steal code linked to Google's Gemini AI models (2026-12-29)",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+        },
+        {
+          "name": "Hacker News — Unauthorized exfiltration from a testing environment (2026-12-29)",
+          "url": "https://news.ycombinator.com/item?id=51104011"
+        }
+      ],
+      "coupang": {
+        "heading": "계정과 개발 장비를 지키는 보안 주변기기",
+        "items": [
+          {
+            "name": "USB 보안 키 (FIDO2)",
+            "blurb": "비밀번호 대신 하드웨어 키로 로그인·2단계 인증을 지키는 보안 키",
+            "keyword": "USB 보안 키 FIDO2",
+            "searchUrl": "https://www.coupang.com/np/search?q=USB%20%EB%B3%B4%EC%95%88%20%ED%82%A4%20FIDO2",
+            "partnerUrl": null,
+            "partnerPending": true
+          },
+          {
+            "name": "VPN 공유기",
+            "blurb": "외부 접속 구간을 암호화해 주는 가정·사무실용 VPN 지원 공유기",
+            "keyword": "VPN 공유기",
+            "searchUrl": "https://www.coupang.com/np/search?q=VPN%20%EA%B3%B5%EC%9C%A0%EA%B8%B0",
+            "partnerUrl": null,
+            "partnerPending": true
+          }
+        ]
+      },
+      "featured": true
+    },
+    {
+      "id": "glibc-output-charset-root-cve-2026-136270",
+      "category": "dev",
+      "categoryLabel": "개발/오픈소스",
+      "date": "2026-12-30",
+      "readMinutes": 7,
+      "title": "26년 묵은 glibc 결함으로 비밀번호 없이 root… 'OUTPUT_CHARSET' 취약점 CVE-2026-136270",
+      "subtitle": "보안기업 Wakefield, 12월 29일 상세 분석 공개 — su 오류 메시지가 서식 문자열로 바뀌어 `%n`으로 메모리 덮어쓰기 / glibc 2.2~2.44 영향, 데비안·우분투·RHEL·페도라·아마존리눅스·아치에서 재현 / 12월 8일 패치 나왔지만 연구진 “대부분 시스템은 아직 취약” · HN 529점",
+      "tags": [
+        "Linux",
+        "glibc",
+        "CVE-2026-136270",
+        "로컬 권한상승",
+        "보안"
+      ],
+      "thumb": {
+        "emoji": "🐧",
+        "from": "#1e1b4b",
+        "to": "#f43f5e"
+      },
+      "lead": "보안기업 웨이크필드(Wakefield)가 12월 29일 리눅스 핵심 라이브러리 glibc의 로컬 권한상승 취약점 CVE-2026-136270(권고 GLIBC-SA-2026-0033)의 상세 분석을 공개했다. 1999년에 들어온 환경 변수 OUTPUT_CHARSET이 수정 권한이 있는(setuid) 프로그램에서 걸러지지 않고, UTF-7 변환과 2020년 파서 변경이 겹치면서 su 같은 프로그램의 오류 메시지가 공격자가 조작한 서식 문자열로 바뀐다. 연구진은 데비안 12에서 비밀번호 프롬프트가 뜨기도 전에 root 셸을 얻었다. 11월 11일 보고돼 12월 8일 패치됐지만, 연구진은 “대부분 시스템이 아직 취약하다”고 말했다. 해커뉴스 글은 529점·댓글 190개를 기록했다.",
+      "summary": [
+        "웨이크필드 연구진은 12월 29일 glibc 취약점 CVE-2026-136270의 분석 글을 공개했다. setuid 프로그램에서 OUTPUT_CHARSET 환경 변수가 정리되지 않아 생기는 문제로, UTF-7 변환 시 메시지의 널 종료 문자가 사라져 오류 문자열이 공격자가 조작한 메모리 뒤까지 이어지고, getopt가 이를 printf 계열 함수의 서식 문자열로 넘기면서 `%n` 쓰기 원시 연산이 가능해진다.",
+        "연구진은 데비안 12의 su에서 약 2번에 1번꼴로 root 셸을 얻었고, 우분투 22.04(sudo), RHEL 8·9, 페도라, 아치, 아마존 리눅스 2023, openSUSE 등에서도 재현했다. glibc 2.2~2.44가 영향을 받으며, CVSS 3.1 점수는 7.8이다. 알파인(musl)이나 번역 파일이 없는 우분투 서버·대부분의 컨테이너는 해당하지 않는다.",
+        "취약점은 11월 11일 glibc 보안팀에 보고돼 12월 8일 패치와 권고가 나왔다. 수정은 setuid 프로그램 시작 시 OUTPUT_CHARSET을 제거하고, gettext가 보안 모드에서 이를 무시하도록 바꾼 것이다. 연구진은 3주가 지난 시점에도 대부분 시스템이 패치를 적용하지 않았다며 배포판 패키지 관리자로 glibc를 즉시 업데이트하라고 권했다."
+      ],
+      "body": [
+        {
+          "h": "잘못된 옵션 하나가 root 셸을 만들었다",
+          "p": "웨이크필드의 이기트 콜라코글루, 툰 클링, 외즈귄 쿨테킨, 타하 비이크는 글에서 우연한 관찰로 시작된 연구를 설명한다. 리눅스에서 LANGUAGE는 프로그램이 응답할 언어를, OUTPUT_CHARSET은 메시지를 출력할 인코딩을 정한다. 이들은 데비안 12에서 LANGUAGE=de, OUTPUT_CHARSET=UTF-7을 설정하고 su에 없는 옵션(-Z)을 넘겼다. 그러자 독일어 오류 메시지 “Ungültige Option”이 UTF-7로 인코딩된 뒤, 메시지가 끝나야 할 자리에 OUTPUT_CHARSET에 넣은 표식(+AA56.02657…)이 그대로 이어져 출력됐다. 원인은 glibc 내부의 인코딩 처리였다. UTF-7 변환기는 널 바이트(\\0)를 그대로 통과시키지 않고 16개의 0비트를 ‘+AA’로 적어 버려, 번역문이 종료되지 않은 채 메모리 뒤까지 읽히게 만들었다. 문제는 여기서 끝나지 않았다. getopt가 이 번역 문자열을 fprintf의 두 번째 인자, 즉 서식 문자열 자리에 그대로 넘기고 있었고, 공격자가 넣은 바이트가 서식 문자열로 해석되면서 `%n`을 통한 메모리 쓰기가 가능해졌다. 연구진은 “약 두 시간 만에 su가 비밀번호를 묻기도 전에 데비안 12에서 root 셸을 얻었다”고 밝혔다. 공격 스크립트를 작성하는 비용은 ‘몇 센트’ 수준이었다고 한다."
+        },
+        {
+          "h": "1999년의 누락과 2020년의 파서 변경이 겹쳤다",
+          "p": "OUTPUT_CHARSET은 1999년 8월 glibc에 들어왔다. 당시 gettext를 glibc 자체 문자 변환기(gconv)로 옮기던 울리히 드레퍼는 1년 전 LANGUAGE에는 setuid 프로그램용 검사를 붙였지만 OUTPUT_CHARSET에는 같은 장치를 넣지 않았다. 2000년 9월 setuid 프로그램 시작 전에 지우는 환경 변수 목록(unsecvars.h)이 생겼을 때도 이 변수는 빠져 있었다. 2000년 9월 추가된 UTF-7 변환기의 널 종료 처리와 맞물려 문제가 성립했다. 2020년의 두 변경이 결정적이었다. 7월에 문자셋 이름 파서가 이름을 힙에 복사하도록 바뀌었고(glibc 2.32), 9월에는 gettext가 OUTPUT_CHARSET에도 그 파서를 쓰게 됐다(2.33). 두 수정 모두 ‘버퍼 끝을 넘어가는 번역’과는 무관했지만, 결과적으로 번역문이 방금 전 파서가 쓰던 메모리에 놓이면서 공격자가 넣은 문자셋 이름의 나머지 바이트가 오류 메시지 뒤에 붙어 나왔다. setuid의 권한 경계를 무너뜨린 건 단일 결함이 아니라 26년에 걸친 여러 ‘각각은 합리적이었던’ 변경의 누적이었다."
+        },
+        {
+          "h": "영향 범위: 사실상 모든 주요 리눅스 배포판",
+          "p": "공격이 성립하는 조건은 세 가지다. glibc를 쓰고, 2020년 변경이 담긴 버전(2.32·2.33 이상, RHEL 8과 데비안 11은 백포트)이며, 최소 한 언어의 번역 파일이 설치돼 있어야 한다. 데스크톱은 기본이고 많은 서버가 이 조건을 갖춘다. 연구진은 공식 이미지 기본 설정에서 데비안 12(su, 약 2번에 1번), 데비안 11(chfn, 1/9), 데비안 13(su, 1/13), 우분투 20.04 데스크톱(chfn, 1/5), 우분투 22.04 데스크톱(sudo, 1/2), 우분투 24.04·26.04 데스크톱(su, 170~260번에 1번, 수 초), 아마존 리눅스 2023(su·umount), RHEL 8(su, 1/2), RHEL 9(umount, 컨테이너 1/2·실제 VM 약 1/1,500로 평균 30분), 페도라 45(su·passwd, 1/25), 아치(su·passwd, 1/35), openSUSE Leap 15.6(su, 1/20)에서 root를 얻었다고 보고했다. 실패하면 프로그램이 죽을 뿐이어서 다시 실행하면 되고, 우분투에서는 시도 한 번이 수십 밀리초라 250번에 1번이어도 수 초 안에 root를 얻는다. 반면 알파인 등 musl 기반, 언어 팩을 설치하지 않은 우분투 서버·클라우드 이미지, 번역 파일을 제거한 대부분의 컨테이너 이미지는 해당하지 않는다. 예외로 공식 postgres·postgis 도커 이미지는 번역을 포함해, 데이터베이스 사용자나 SQL에서 COPY … TO PROGRAM을 실행할 수 있는 사람이 컨테이너 안에서 root가 될 수 있었다. 아마존 리눅스 2와 CentOS 7은 glibc가 낡아 기법이 통하지 않지만 아마존은 그래도 수정본을 배포하고 있다."
+        },
+        {
+          "h": "12월 8일 패치, 대응은 ‘지금 glibc 업데이트’",
+          "p": "연구진은 11월 11일 glibc 보안팀에 보고서와 모든 지원 브랜치용 패치를 보냈다. 검토 후 glibc 팀은 배포판들과 함께 12월 8일 수정본을 공개했다. 패치(커밋 360590d3, 2.45)는 두 군데를 바꾼다. 프로그램 시작 시 제거할 환경 변수 목록(sysdeps/generic/unsecvars.h)에 OUTPUT_CHARSET을 추가하고, 실행 중 다시 설정하는 경우까지 막으려고 gettext가 `__libc_secure_getenv`로 이 변수를 읽도록 했다. UTF-7 변환기 자체는 손대지 않았다. 공식 권고 GLIBC-SA-2026-0033은 영향 버전을 glibc 2.2~2.44로 적고 CVSS 3.1 점수를 7.8(기밀성·무결성·가용성 모두 높음)로 매겼다. 같은 날 glibc는 정규식 컴파일·실행 중 이중 해제(CVE-2026-145112), catopen의 LANG 경로 순회(CVE-2026-146837), CP1255 문자셋 버퍼 오버플로(CVE-2026-146838) 권고도 함께 냈다. 연구진은 12월 29일 글에서 “가장 빠른 수정 지점은 setuid 프로그램이 애초에 사용자로부터 OUTPUT_CHARSET을 받지 않는 것”이라고 설명하며, 배포판 패키지 관리자로 glibc를 업데이트하라고 권했다. 글을 쓴 시점에 대부분 시스템이 아직 취약하다는 것이 이들의 판단이다."
+        }
+      ],
+      "insight": [
+        "환경 변수 하나가 setuid 권한 경계를 무너뜨린 전형적인 사례다. LANGUAGE는 1998년에, GCONV_PATH는 그 뒤에 차단됐지만 OUTPUT_CHARSET은 26년 동안 목록에 없었다. ‘거부 목록’에 기대는 보안은 새 환경 변수가 생길 때마다 같은 구멍을 다시 만든다. 민감한 라이브러리는 화이트리스트와 secure_getenv 같은 기본 거부 방식을 취해야 한다.",
+        "컨테이너와 최소 이미지가 오히려 안전했다는 점이 흥미롭다. 번역 파일이 없으면 공격 자체가 성립하지 않는다. 반대로 말하면 편의 기능인 다국어 번역이 곧 공격 표면이었다. 공식 postgres·postgis 이미지처럼 번역을 함께 넣은 이미지가 예외였던 만큼, 이미지에 무엇이 들어 있는지가 보안 등급을 가른다.",
+        "패치보다 ‘적용’이 관건이다. 12월 8일 공개돼 이미 3주 가까이 지났지만 연구진은 여전히 대부분 시스템이 취약하다고 본다. 개인 서버·개발 장비는 지금 glibc 패키지를 확인하고 업데이트한 뒤, setuid 바이너리와 서비스가 새 라이브러리를 쓰도록 재시작·재부팅 여부까지 점검하는 것이 현실적인 대응이다."
+      ],
+      "facts": [
+        {
+          "label": "취약점",
+          "value": "CVE-2026-136270 · GLIBC-SA-2026-0033 · CVSS 3.1 7.8 (AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H)"
+        },
+        {
+          "label": "원인",
+          "value": "OUTPUT_CHARSET이 AT_SECURE setuid 프로그램에서 정리되지 않음 · glibc 2.2~2.44(1999년 커밋 c90a2db6 이후) 영향"
+        },
+        {
+          "label": "발견·일정",
+          "value": "웨이크필드(이기트 콜라코글루 등 4인) · 11월 11일 보고 및 패치 제출 · 12월 8일 패치(커밋 360590d3, 2.45) · 12월 29일 상세 글"
+        },
+        {
+          "label": "재현 결과",
+          "value": "데비안 12 su 약 1/2 · 우분투 22.04 sudo 1/2 · RHEL 9 VM umount 약 1/1,500(평균 30분) · 페도라 45·아치·아마존 리눅스 2023 등에서도 root"
+        },
+        {
+          "label": "예외",
+          "value": "알파인(musl) · 언어 팩 없는 우분투 서버·클라우드 이미지 · 대부분 컨테이너(공식 postgres·postgis 이미지는 취약) · 아마존 리눅스 2·CentOS 7은 기법 미적용"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wakefield — A 26-year-old glibc bug gives you root without a password (2026-12-29)",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        },
+        {
+          "name": "oss-security — The GNU C Library security advisories update for 2026-12-08 (GLIBC-SA-2026-0033)",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/08/8"
+        },
+        {
+          "name": "NVD — CVE-2026-136270",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-136270"
+        },
+        {
+          "name": "SiliconANGLE — 26-year-old GNU C Library bug can give local users root on most major Linux distributions (2026-12-29)",
+          "url": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/"
+        },
+        {
+          "name": "Hacker News — A 26-year-old glibc bug that gives you root without a password (2026-12-29)",
+          "url": "https://news.ycombinator.com/item?id=51109070"
+        }
+      ],
+      "coupang": {
+        "heading": "리눅스 테스트·백업에 쓰는 장비",
+        "items": [
+          {
+            "name": "미니 PC",
+            "blurb": "패치 적용·취약점 점검용 리눅스 랩으로 쓰기 좋은 저전력 미니 PC",
+            "keyword": "미니 PC",
+            "searchUrl": "https://www.coupang.com/np/search?q=%EB%AF%B8%EB%8B%88%20PC",
+            "partnerUrl": null,
+            "partnerPending": true
+          },
+          {
+            "name": "외장 SSD 1TB",
+            "blurb": "업데이트 전 서버 설정과 데이터를 백업해 두는 휴대용 외장 SSD",
+            "keyword": "외장 SSD 1TB",
+            "searchUrl": "https://www.coupang.com/np/search?q=%EC%99%B8%EC%9E%A5%20SSD%201TB",
+            "partnerUrl": null,
+            "partnerPending": true
+          }
+        ]
+      },
+      "featured": false
+    },
+    {
+      "id": "minicpm-o-5-5-open-source-full-duplex",
+      "category": "ai",
+      "categoryLabel": "AI/LLM",
+      "date": "2026-12-30",
+      "readMinutes": 6,
+      "title": "OpenBMB, 35B-A3B 'MiniCPM-o 5.5' 오픈소스 공개… 말하면서 보고·듣고 도구까지 쓴다",
+      "subtitle": "아파치 2.0으로 가중치 공개 — 실시간 영상·음성 보며 대화·추론·도구 호출을 한 타임라인에 / 자체 측정 FDB v1.5 86.4점(GPT-Live-1 80.1)… “100B 이하 옴니모달 SOTA” 주장 / M4 아이패드서 메모리 42.4→7.58GiB, P95 지연 2.28→0.88초",
+      "tags": [
+        "OpenBMB",
+        "MiniCPM-o",
+        "오픈소스 모델",
+        "풀듀플렉스",
+        "옴니모달"
+      ],
+      "thumb": {
+        "emoji": "🎙️",
+        "from": "#0f172a",
+        "to": "#22d3ee"
+      },
+      "lead": "오픈소스 모델 팀 OpenBMB가 12월 29일 MiniCPM-o 5.5의 가중치를 아파치 2.0 라이선스로 공개했다. 35B-A3B(총 350억·활성 30억 매개변수) 전문가 혼합(MoE) 모델로, 회사는 “세계 최초의 네이티브 풀듀플렉스 옴니모달 에이전트 모델”이라고 소개한다. 실시간 영상·음성을 보면서 발화하고, 추론하고, 도구를 호출하는 일을 한 타임라인에서 처리하는 ‘OmniAgent-Flow’가 핵심이다. 회사가 공개한 자체 벤치마크에서는 FDB v1.5에서 86.4점으로 GPT-Live-1(80.1)을 앞섰고, M4 아이패드에서 메모리 사용량을 82% 줄여 P95 결정 지연을 0.88초로 낮췄다고 한다. API는 12월 23일 먼저 공개됐다.",
+      "summary": [
+        "OpenBMB가 12월 29일 MiniCPM-o 5.5 가중치를 아파치 2.0으로 공개했다. 허깅페이스와 모델스코프에 BF16·GGUF·GPTQ·AWQ 형식을 올렸고, API는 12월 23일 먼저 나왔다. 35B-A3B MoE 구조로 “세계 최초의 네이티브 풀듀플렉스 옴니모달 에이전트 모델”을 표방한다.",
+        "OmniAgent-Flow는 영상·음성 지각, 발화, 추론, 도구 호출을 시분할 다중화로 한 타임라인에 엮는다. 도구가 실행되는 동안에도 주변을 보고 대화를 이어 가며, 사용자의 끼어들기나 의도 변경에 바로 적응한다. DuFlex로 무엇을 감시하고 언제 말하거나 조용히 행동할지, 어떤 도구를 쓸지 설정한다.",
+        "회사가 공개한 수치로 Omni-StreamingEval 76.6(두바오-시드-리얼타임 61.5), FDB v1.5 86.4(GPT-Live-1 80.1), FDB v3 60%(제미나이 4 라이브 59%)를 기록했다. M4 아이패드에서 메모리는 42.4→7.58GiB, P95 지연은 2.28→0.88초. 모두 자체 측정치로 독립 재현은 아직 없다."
+      ],
+      "body": [
+        {
+          "h": "35B-A3B 모델 하나가 앞·뒤 모델 두 개 몫을",
+          "p": "OpenBMB는 지금까지 실시간 대화와 복잡한 작업을 함께 처리하려면 모델을 둘로 나눠 쓰는 경우가 많았다고 짚는다. 앞에서는 대화를 맡는 모델이 말하고, 뒤에서는 추론 모델이 작업을 수행하는 식이다. 대화와 작업이 복잡해지면 두 모델의 문맥을 동기화하고 지시를 중계하는 별도 조율 계층이 필요했다. MiniCPM-o 5.5는 이를 한 모델 안에서 처리한다. OmniAgent-Flow는 각 시간 조각(time slice)에서 먼저 발화를 생성하고, 남은 연산 시간에 추론과 도구 호출을 만든다. 추론 시간이 더 필요하면 여러 시간 조각에 걸쳐 이어 간다. 도구 결과는 비동기로 돌아오므로 모델은 기다리는 동안에도 주변을 계속 살피고 사용자와 대화한다. 회사는 “한때 앞 모델과 뒤 모델이 함께 해야 했던 일을 한 모델이 할 수 있게 됐다”고 설명한다."
+        },
+        {
+          "h": "DuFlex와 자체 벤치마크 — “회사 측정치”라는 단서",
+          "p": "DuFlex는 개발자가 에이전트의 상호작용을 세 축으로 조정하는 방식이다. 지각(무엇을 보고 들을지, 연속 감시할지 요청 시에만 볼지), 소통(어떤 소리에 반응하고 언제 말하거나 듣기만 하거나 조용히 행동할지), 행동(어떤 도구를 언제 쓰고 다른 에이전트와 어떻게 일할지)이다. OpenBMB가 공개한 수치를 보면 실시간 시청각 이해 Omni-StreamingEval에서 76.6점으로 두바오-시드-리얼타임-1.0(61.5), 제미나이 4 라이브(48.9)를 앞섰다. 풀듀플렉스 음성 상호작용 FDB v1.5는 4개 과제 평균 86.4점으로 GPT-Live-1(80.1)보다 높다. 다중 단계 도구 사용 FDB v3의 첫 시도 성공률은 60%로 제미나이 4 라이브(59%)를 근소하게 넘었고, 실제 오디오·영상을 보고 도구 호출을 촉발하는 OmniLiveAct에서는 35%를 기록했다(GPT-Live-1.2 30.0%, 제미나이 4 라이브 6.3%). 다만 모두 자체 측정이고 비교 조건도 제각각이라는 점은 OpenBMB도 밝히고 있다. GPT-Live-1은 옴니모달 입력이 아닌 오디오 전용 벤치마크로만 비교했고, 제미나이 4 라이브는 기본 사고 수준(thinking level)에서 평가했다. 모델 카드는 “100B 이하 옴니모달 모델 중 SOTA”라고 주장하지만 독립 기관의 재현 결과는 아직 없다."
+        },
+        {
+          "h": "M4 아이패드에서 실시간… 메모리 82% 절감",
+          "p": "회사는 같은 날 성능 수치 중 ‘기기 안에서 도는 속도’를 강조했다. Lookahead Expert Scheduling 2.0(LES 2.0)으로 전문가 스케줄링을 디코딩뿐 아니라 프리필(prefill) 단계까지 확장하고, 온디바이스 메모리·양자화 최적화를 더해 M4 아이패드에서 실시간 추론이 가능해졌다는 설명이다. 메모리 사용량은 42.4GiB에서 7.58GiB로 약 82% 줄었고, P95 결정 지연은 2.28초에서 0.88초로 낮아졌다. 이 모델은 대화 중에 긴 작업을 비동기 백그라운드 에이전트에 넘기는 구조도 지원한다. ‘CPM-o 데스크톱’과 ‘에이전트버스(AgentBus)’가 공유 메모리로 코드덱스·클로드 코드 같은 에이전트를 조율해, 실시간 대화 중에 작업을 배정·갱신·취소할 수 있다고 한다."
+        },
+        {
+          "h": "생태계와 한계",
+          "p": "가중치와 코드는 아파치 2.0으로 공개됐다. 실행 환경은 vLLM, vLLM-Omni, SGLang-Omni, llama.cpp, llama.cpp-omni를 지원하고, 출시 첫날부터 화웨이 어센드, 인텔, 메타X, 호우모 AI 등에서 돌아가며 FlagOS를 통해 칩 지원을 넓힌다고 밝혔다. 텍스트·비전용 보조 모델 DSpark를 추측 디코딩에 선택적으로 쓸 수 있지만, 이 모델은 풀듀플렉스 모드를 지원하지 않는다. 아직 확인되지 않은 것도 많다. 벤치마크는 전부 자체 측정이고, 모델 카드의 비교군 설정도 다르다. ‘세계 최초’라는 표현 역시 회사의 정의에 따른 것이다. API는 12월 23일, 오픈소스 가중치는 12월 29일 공개돼 실제 서비스 품질과 지연, 요금은 사용해 봐야 판단할 수 있다."
+        }
+      ],
+      "insight": [
+        "풀듀플렉스·옴니모달 에이전트가 오픈 웨이트로 내려오면서 실시간 음성·영상 비서를 만드는 팀의 모델 비용 장벽이 낮아졌다. 35B-A3B 구조는 소비자용 GPU와 일부 엣지 기기에서도 감당할 수 있는 규모라, 로봇·상담·교육·접근성 앱에서 실험이 늘어날 가능성이 크다.",
+        "벤치마크는 전부 자사 측정이고 비교 조건이 제각각이다. GPT-Live-1은 오디오 전용으로만 비교했고 제미나이 4 라이브는 기본 사고 수준에서 평가했다. 실제 한국어 응답 품질과 지연, 끼어들기 대응은 독립 재현과 실사용 평가가 나와야 판단할 수 있다.",
+        "의미는 ‘기기 안에서 도는 실시간 에이전트’를 35B 규모로 구현했다는 데 있다. 카메라·마이크를 상시 켜 두고 클라우드 없이 대화하고 화면을 조작하는 기능이 아이패드·노트북에서 가능해지는지가 다음 관전 포인트다."
+      ],
+      "facts": [
+        {
+          "label": "발표·공개",
+          "value": "OpenBMB · 2026-12-29 가중치 오픈소스(API는 12-23) · 아파치 2.0 · BF16·GGUF·GPTQ·AWQ (허깅페이스·모델스코프)"
+        },
+        {
+          "label": "구조",
+          "value": "35B-A3B MoE · OmniAgent-Flow(시분할 멀티플렉싱) · DuFlex · CPM-o 데스크톱·AgentBus"
+        },
+        {
+          "label": "자체 벤치마크",
+          "value": "Omni-StreamingEval 76.6 · FDB v1.5 86.4 · FDB v3 60% · OmniLiveAct 35% · OmniPro 38.5 (회사 표시 수치)"
+        },
+        {
+          "label": "효율(LES 2.0)",
+          "value": "M4 아이패드 로컬 실행 · 메모리 42.4→7.58GiB(-82%) · P95 결정 지연 2.28→0.88초"
+        },
+        {
+          "label": "실행 생태계",
+          "value": "vLLM·vLLM-Omni·SGLang-Omni·llama.cpp·llama.cpp-omni · 첫날부터 화웨이 어센드·인텔·메타X·호우모 AI 지원"
+        }
+      ],
+      "sources": [
+        {
+          "name": "OpenBMB — MiniCPM-o 5.5: The First Native Full-Duplex Omni-Modal Agent Model (2026-12-29)",
+          "url": "https://openbmb.cn/en/model/minicpm-o-5-5"
+        },
+        {
+          "name": "Hugging Face — openbmb/MiniCPM-o-5_5",
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+        },
+        {
+          "name": "GitHub — OpenBMB/MiniCPM-o (Open-source release of MiniCPM-o 5.5, 2026-12-29)",
+          "url": "https://github.com/OpenBMB/MiniCPM-o"
+        }
+      ],
+      "coupang": {
+        "heading": "실시간 대화형 AI로 쓰는 주변기기",
+        "items": [
+          {
+            "name": "USB 콘덴서 마이크",
+            "blurb": "실시간 음성 대화 테스트에 쓰기 좋은 USB 콘덴서 마이크",
+            "keyword": "USB 콘덴서 마이크",
+            "searchUrl": "https://www.coupang.com/np/search?q=USB%20%EC%BD%98%EB%8D%B4%EC%84%9C%20%EB%A7%88%EC%9D%B4%ED%81%AC",
+            "partnerUrl": null,
+            "partnerPending": true
+          },
+          {
+            "name": "4K 웹캠",
+            "blurb": "모델이 화면 너머를 ‘보게’ 해 주는 고해상도 웹캠",
+            "keyword": "4K 웹캠",
+            "searchUrl": "https://www.coupang.com/np/search?q=4K%20%EC%9B%B9%EC%BA%A0",
+            "partnerUrl": null,
+            "partnerPending": true
+          }
+        ]
+      },
+      "featured": false
+    },
+    {
+      "id": "moore-threads-mtt-s6000-t1000-100k-cluster",
+      "category": "bigtech",
+      "categoryLabel": "빅테크/서비스",
+      "date": "2026-12-30",
+      "readMinutes": 7,
+      "title": "무어스레드, 'MTT S6000' 공개… 256칩 초노드·10만 GPU 클러스터로 엔비디아에 도전",
+      "subtitle": "베이징 MUSA 개발자 콘퍼런스서 학습 GPU S6000·추론 GPU T1000 발표 — 전 세대 대비 연산 3배 주장 / 16칩 서버 SGX6000H “2.3TB 메모리, 학습 성능 5배” · C256 초노드 “국제 플래그십의 106%” / 공시 “고객 협의 단계, 아직 매출 없음”… CEO “미·중 연산력 격차 7대 1”",
+      "tags": [
+        "Moore Threads",
+        "GPU",
+        "AI 칩",
+        "중국 반도체",
+        "MUSA"
+      ],
+      "thumb": {
+        "emoji": "⚙️",
+        "from": "#1e293b",
+        "to": "#f59e0b"
+      },
+      "lead": "중국 GPU 기업 무어스레드가 12월 29일 베이징에서 연 MUSA 개발자 콘퍼런스에서 차세대 플래그십 학습 GPU MTT S6000과 데이터센터 추론 GPU MTT T1000을 공개했다. S6000 16개와 2.3TB 메모리를 담은 서버 SGX6000H, 256개 S6000을 묶은 초노드 MTT C256, 10만 GPU 규모 지능형 컴퓨팅 클러스터 계획, 소비자·전문가용 그래픽카드 MTT S180·X500도 함께 내놨다. 창업자 장젠중 CEO는 “중국과 미국의 연산력 격차가 이미 7대 1”이라며 칩으로 이 격차를 메워야 한다고 말했다. 같은 날 회사 공시는 신제품이 고객 기술 협의·주문 논의 단계로 아직 매출이 없다고 못 박았다.",
+      "summary": [
+        "무어스레드가 12월 29일 베이징 MUSA 개발자 콘퍼런스에서 차세대 플래그십 학습 GPU MTT S6000과 추론 GPU MTT T1000을 공개했다. S6000은 네이티브 FP4 연산과 GPU 간 고대역폭 연결을 지원하며, 장젠중 CEO는 전 세대 S5000의 AI 연산력 3배라고 주장했다.",
+        "S6000 16개와 2.3TB 메모리를 담은 SGX6000H 서버는 전 세대 대비 대형 모델 학습 성능 약 5배라고 회사는 밝혔다. 256개 S6000을 묶은 MTT C256 초노드는 Kimi K3.1 Pro 실행에서 “국제 플래그십 제품” 시스템 처리량의 106%를 냈다고 주장하며, 10만 GPU 규모 클러스터 계획도 제시했다.",
+        "회사는 같은 날 공시에서 신제품이 고객 기술 협의·주문 논의 단계로 매출은 아직 없다고 밝혔다. 장 CEO는 “미·중 연산력 격차가 이미 7대 1”이라며 칩으로 메워야 한다고 말했다. 모든 성능 수치는 회사 발표로, 독립 검증은 아직 없다."
+      ],
+      "body": [
+        {
+          "h": "S6000과 SGX6000H — 학습 라인업",
+          "p": "무어스레드가 공개한 MTT S6000은 S5000의 뒤를 잇는 플래그십 GPU로, 클라우드 대규모 언어모델 학습과 추론을 겨냥한다. 네이티브 FP4 연산과 더 높은 대역폭의 GPU 간 연결을 지원한다. 회사는 S6000 두 개를 하나의 모듈로 묶은 듀얼칩 구성을 쓰는 AI 서버 MTT S6000H와, S6000 16개에 2.3TB 메모리를 담은 SGX6000H를 함께 내놨다. 테크노드에 따르면 회사는 SGX6000H가 기존 S5000 플랫폼보다 대형 모델 학습 성능이 약 5배라고 주장했다. 상하이증권거래소 공시(종목코드 688795)에서 회사는 S6000이 클라우드 대규모 모델 학습·추론 등 AI 응용을 겨냥하며, 이를 바탕으로 가속카드·서버·초노드·클러스터의 다층 제품군을 구성한다고 설명했다. 모든 제품은 자체 통합 아키텍처 ‘MUSA’를 기반으로 한다."
+        },
+        {
+          "h": "T1000·C256·10만 GPU 클러스터 — 추론과 스케일",
+          "p": "MTT T1000은 데이터센터용 AI 추론 GPU다. 대형 언어모델뿐 아니라 컴퓨터 비전, 영상 생성, 검색·추천 시스템을 겨냥한다. 무어스레드는 32개 T1000을 묶은 추론 클러스터 MTT C32도 만들었다. 학습 쪽 확장은 더 공격적이다. 256개 S6000을 긴밀하게 연결한 초노드 MTT C256은 국제 플래그십 제품 대비 시스템 수준 처리량이 106%라고 회사는 주장한다. SCMP는 무어스레드가 모델 Kimi K3.1 Pro를 돌려 이 수치를 냈다고 전하며, 엔비디아의 플래그십 랙 시스템이 블랙웰 GPU 72개를 묶는 것과 비교했다. C256을 기본 확장 단위로 하는 10만 카드 규모 클러스터 기술 방안은 10조 매개변수급 모델 학습을 지원하도록 설계됐고, 대형 모델용 ‘쿠어(Ku’e) 3.0’ 컴퓨팅 클러스터도 함께 제시됐다. 이 밖에 개인용 AI 연산·창작·엔터테인먼트를 겨냥한 전기능 그래픽카드 MTT S180, CAD·CAE·BIM과 단말 추론을 겨냥한 전문가용 MTT X500도 공개됐다."
+        },
+        {
+          "h": "“격차가 이미 7대 1”… 수출통제라는 배경",
+          "p": "장젠중 창업자 겸 CEO는 콘퍼런스에서 “중국과 미국의 연산력 격차는 이미 7대 1”이라며 “우리는 칩에 의존해 이 격차를 해결하고 메워야 한다”고 말했다. SCMP는 이번 발표가 미국의 최신 수출통제 물결 이후 나왔다고 짚었다. 지난 11월 미국은 중국 기업이 해외 데이터센터에 있는 규제 대상 미국산 칩으로 AI 모델을 학습하는 우회로를 막는 원격 접속 규칙을 도입했다. 외국 칩 접근이 조여지면서 화웨이, 하이곤 등 중국 국내 경쟁사들도 올해 제품 라인을 확장해 왔다. 글로벌타임스에 따르면 회사는 이번 라인업이 기술 자립을 가속하기 위한 것이라고 설명했다. 정부 주도 자급 사슬 구축과 맞물려 무어스레드의 발표는 ‘국내산 GPU로 학습까지 감당하겠다’는 선언으로 읽힌다."
+        },
+        {
+          "h": "공시가 함께 못 박은 단서 — “아직 매출 없음”",
+          "p": "야심찬 수치와 달리 회사 공시의 결론은 조심스럽다. 무어스레드는 공시에서 신제품이 “현재 고객 기술 협의와 주문 요구 논의 단계”이며 “아직 매출을 형성하지 못했다”고 밝혔다. 10만 카드급 클러스터 기술 방안은 아직 상업화 검증이 남았고, 시장 침투나 고객 구매가 기대에 못 미칠 위험이 있다고도 적었다. 일간이차이도 신제품 중 매출이 발생한 것은 없다고 전했다. 성능 주장 역시 대부분 회사 자체 측정이다. ‘국제 플래그십의 106%’라는 수치의 비교 모델·정밀도·배치 조건이 충분히 공개되지 않아, 엔비디아 최신 시스템과의 직접 비교는 독립 벤치마크가 나와야 판단할 수 있다."
+        }
+      ],
+      "insight": [
+        "승부처는 단일 칩 성능보다 ‘연결’로 옮겨갔다. 무어스레드가 256칩 초노드와 10만 GPU 클러스터를 앞세운 것은 엔비디아의 랙 스케일 시스템과 정면으로 겨루겠다는 선언이다. 다만 하드웨어 스펙보다 컴파일러·프레임워크가 따라주는 소프트웨어 생태계(MUSA)와 실제 공급량에서 판가름 날 가능성이 크다.",
+        "“국제 플래그십의 106%”는 자사 측정이고 비교 조건이 제한적으로 공개됐다. 반면 공시는 매출 제로·고객 협의 단계라고 분명히 적었다. 낙관적 수치와 보수적 공시 사이의 간극은 실제 수주와 독립 벤치마크로 확인돼야 한다.",
+        "미·중 연산력 격차와 수출통제가 중국 내수 GPU 수요를 떠받치는 구조다. 화웨이·하이곤 등과 함께 국내 AI 인프라 공급망을 채울 수 있을지가 2027년 중국 반도체의 최대 관전 포인트다."
+      ],
+      "facts": [
+        {
+          "label": "발표",
+          "value": "무어스레드, 2026-12-29 베이징 MUSA 개발자 콘퍼런스 · 상하이증권거래소 공시(688795, 공고 2026-048)"
+        },
+        {
+          "label": "학습 제품",
+          "value": "MTT S6000(네이티브 FP4) · SGX6000H 16칩·2.3TB 메모리 · 전 세대 S5000 대비 AI 연산 3배·학습 성능 약 5배(회사 주장)"
+        },
+        {
+          "label": "추론·스케일",
+          "value": "MTT T1000 추론 GPU · MTT C32(32칩) · MTT C256 초노드(256 S6000) · 10만 GPU 클러스터 계획 · 10조 매개변수 모델 지향"
+        },
+        {
+          "label": "성능 주장",
+          "value": "C256이 Kimi K3.1 Pro에서 ‘국제 플래그십’ 시스템 처리량의 106% · 엔비디아 플래그십 랙은 블랙웰 72 GPU (SCMP)"
+        },
+        {
+          "label": "상태",
+          "value": "고객 기술 협의·주문 논의 단계로 아직 매출 없음 · CEO “미·중 연산력 격차 7대 1” · S180·X500 그래픽카드도 공개"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechNode — Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster (2026-12-29)",
+          "url": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/"
+        },
+        {
+          "name": "South China Morning Post — Moore Threads targets US-China computing gap with new 256-chip AI system (2026-12-29)",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system"
+        },
+        {
+          "name": "Yicai Global — China's Moore Threads Rolls Out New Generation of GPUs for AI Computing (2026-12-29)",
+          "url": "https://www.yicaiglobal.com/news/chinas-moore-threads-unveils-new-generation-gpu-products"
+        },
+        {
+          "name": "Global Times — Chinese GPU maker unveils new AI chips, super-node system to fill computing gap amid US restrictions (2026-12-29)",
+          "url": "https://www.globaltimes.cn/page/202612/1377140.shtml"
+        },
+        {
+          "name": "무어스레드 공시 — 关于发布新产品的自愿性披露公告 (2026-12-29, 상하이증권거래소)",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+        }
+      ],
+      "coupang": {
+        "heading": "AI 컴퓨팅·그래픽 작업에 쓰는 장비",
+        "items": [
+          {
+            "name": "RTX 5060 그래픽카드",
+            "blurb": "국내에서도 로컬 AI·게이밍에 쓸 수 있는 보급형 RTX 5060 그래픽카드",
+            "keyword": "RTX 5060 그래픽카드",
+            "searchUrl": "https://www.coupang.com/np/search?q=RTX%205060%20%EA%B7%B8%EB%9E%98%ED%94%BD%EC%B9%B4%EB%93%9C",
+            "partnerUrl": null,
+            "partnerPending": true
+          },
+          {
+            "name": "NVMe SSD 2TB",
+            "blurb": "대형 모델·데이터셋을 저장하기 위한 고속 NVMe SSD",
+            "keyword": "NVMe SSD 2TB",
+            "searchUrl": "https://www.coupang.com/np/search?q=NVMe%20SSD%202TB",
+            "partnerUrl": null,
+            "partnerPending": true
+          }
+        ]
+      },
+      "featured": false
+    },
+    {
+      "id": "lg-gram-pro-2027-ces-aerominum",
+      "category": "gadget",
+      "categoryLabel": "가젯/하드웨어",
+      "date": "2026-12-30",
+      "readMinutes": 6,
+      "title": "LG, CES 2027서 '그램 프로 2027' 공개… 17인치 RTX 5060 모델이 1,570g",
+      "subtitle": "17Z90VR, 전 세대보다 169g 가벼운 1,570g — 90Wh 배터리·WQXGA+ 터치·99% DCI-P3 / 14인치 950g·듀얼 팬, 16인치 OLED 500니트·인텔·AMD 선택 / 온디바이스 우선 '그램 클로' 에이전트… 가격·출시일은 CES 이후 공개",
+      "tags": [
+        "LG전자",
+        "LG gram Pro",
+        "노트북",
+        "CES 2027",
+        "에어로미늄"
+      ],
+      "thumb": {
+        "emoji": "💻",
+        "from": "#0f172a",
+        "to": "#38bdf8"
+      },
+      "lead": "LG전자가 12월 29일 CES 2027에서 공개할 2027년형 그램 프로 라인업을 예고했다. 대표 모델은 엔비디아 지포스 RTX 5060 노트북 GPU를 단 17인치 17Z90VR으로, 무게가 1,570g이다. 전 세대(1,739g)보다 169g 가볍다. 회사는 “RTX 그래픽을 탑재한 17인치 에어로미늄 노트북 중 세계 최경량”이라고 주장한다. 14인치 14Z95V는 950g까지 내려왔고, 16인치 모델은 500니트 OLED와 인텔·AMD 선택지를 제공한다. 온디바이스 AI를 우선하는 에이전트 ‘그램 클로’와 로컬 전용 생산성 도구도 주력이다. 가격과 출시일은 아직 공개되지 않았다.",
+      "summary": [
+        "LG전자가 12월 29일 CES 2027에서 선보일 2027년형 그램 프로를 공개했다. 대표 모델 17Z90VR은 엔비디아 지포스 RTX 5060과 17인치 WQXGA+(2,880×1,800) IPS 터치스크린을 갖추고 1,570g으로 전 세대보다 169g 가볍다. 회사는 “RTX 탑재 17인치 에어로미늄 노트북 중 세계 최경량”이라고 주장한다.",
+        "14인치 14Z95V는 950g(전 세대 1,120g)에 71Wh 배터리와 동급 최초 듀얼 팬을 넣었고, 16인치 모델은 500니트 OLED·DCI-P3 100%·가변주사율과 인텔·AMD 선택지를 제공한다. 색상은 블랙·화이트·실버·브론즈 4종이다.",
+        "소프트웨어는 온디바이스를 우선하는 AI 에이전트 ‘그램 클로’와 네트워크 없이 도는 ‘AI 그램 채팅 온디바이스’·‘그램 노트’가 중심이다. AI 작업 중 민감정보 필터링, 전원 케이블 분리 알림, 분실 시 원격 잠금·데이터 삭제도 넣었다. 가격과 출시일은 CES 이후에 공개될 예정이다."
+      ],
+      "body": [
+        {
+          "h": "17인치에 RTX 5060, 무게는 1.57kg",
+          "p": "LG전자 보도자료의 간판 모델은 그램 프로 17(17Z90VR)이다. 엔비디아 지포스 RTX 5060 노트북 GPU와 17인치 WQXGA+(2,880×1,800) IPS 터치스크린을 탑재했다. 화면은 안티글레어 코팅에 가변주사율(VRR)을 지원하고 DCI-P3 색역을 99% 덮는다. 듀얼 팬으로 발열을 잡고 90Wh 배터리를 넣으면서 무게는 1,570g이다. 전 세대 1,739g보다 169g 가볍다. 회사는 “RTX 그래픽을 탑재한 17인치 에어로미늄 노트북 중 가장 가볍다”고 주장한다. 무게를 줄인 배경에는 알루미늄과 마그네슘을 섞은 자체 소재 ‘에어로미늄’이 있다. LG는 일반 알루미늄보다 항복강도가 56% 높고 표면 경도 4H로 긁힘 저항이 약 135% 더 세다고 설명한다. 같은 17인치 패널에 외장 GPU 대신 인텔 코어 울트라 프로세서를 넣은 17Z90V도 함께 나온다."
+        },
+        {
+          "h": "14인치 950g·16인치 OLED… 라인업 전체",
+          "p": "14인치 그램 프로 14(14Z95V)는 에어로미늄을 새로 적용해 950g까지 줄였다. 전 세대 그램 14(1,120g)보다 약 170g 가볍다. 71Wh 배터리와 이 회사 노트북 중 동급 최초의 듀얼 팬 냉각을 넣었다. OLED는 WQXGA+ 가변주사율 패널과 WUXGA(1,920×1,200) 60Hz 패널 중 고를 수 있다. 16인치 그램 프로 16(16Z90V·16Z95V)은 500니트 피크 밝기와 DCI-P3 100%, 30~120Hz 가변주사율을 지원하는 OLED를 쓴다. 인텔과 AMD 프로세서를 선택할 수 있고 77Wh 배터리, 두께 12.9mm, 무게 약 1,199g이다. 네 모델 모두 블랙·화이트·실버·브론즈 네 가지 색으로 나오며 모델별로 출시 지역이 다를 예정이다."
+        },
+        {
+          "h": "그램 클로와 온디바이스 AI",
+          "p": "이번 라인업의 소프트웨어 중심은 지난 CES에서 예고했던 AI 에이전트 ‘그램 클로(gram Claw)’다. 작업에 따라 온디바이스 AI와 클라우드 AI를 골라 쓰되, 기기 안에서 처리할 수 있는 일은 우선 로컬에서 처리해 토큰 의존과 데이터 유출을 줄인다. 예를 들어 회의 브리핑을 만들면 로컬의 이메일·일정·문서를 먼저 뒤지고, 필요한 뉴스만 클라우드를 골라 쓰는 식이다. 클로드는 클라우드로 보내기 전에 특정 민감정보를 걸러내는 필터도 적용한다. 네트워크 없이 완전히 로컬에서 도는 도구도 있다. ‘AI 그램 채팅 온디바이스’는 자연어로 PC 설정을 바꾸거나 로컬 파일을 검색하고 요약·문제 해결을 돕고, ‘그램 노트’는 회의 녹음에서 화자를 구분하고 검색·편집 가능한 AI 요약을 만든다. 기기 간 연결을 돕는 그램 링크도 함께 제공된다. 보안 기능으로는 AI 작업 중 민감정보 필터링, 전원 케이블이 빠지면 알려 주는 모니터링 모드, 분실 시 원격 잠금·데이터 삭제를 하는 시큐어 록이 있다."
+        },
+        {
+          "h": "아직 모르는 것 — 가격·칩·GPU 전력",
+          "p": "LG는 가격과 출시일을 아직 밝히지 않았다. 엔게젯은 가격·출시 정보는 CES가 끝난 뒤 나올 가능성이 크다고 전했다. 톰스하드웨어는 17인치 RTX 모델의 GPU 전력 설정, CPU·램·저장장치·연결 방식이 공개되지 않아 다른 RTX 5060 노트북과의 성능 비교는 아직 불가능하다고 짚었다. 17인치 패널의 가변주사율 범위도 명시되지 않았다. ‘세계 최경량’과 에어로미늄의 강도·내구성 수치도 모두 LG 자체 발표이고 독립 측정은 없다. 라인업은 CES 2027(1월)에서 실물이 공개되며, 모델별 출시 지역과 시기가 다른 만큼 국내 출시 가격도 그때 확인될 전망이다."
+        }
+      ],
+      "insight": [
+        "‘가벼운 17인치 + 외장 GPU’는 크리에이터와 이동 작업자의 오래된 숙제다. 1,570g에 90Wh를 담았다는 점이 이 제품의 핵심이지만, 무게·강도·긁힘 저항은 전부 회사 발표치라 실측 리뷰가 나와야 진짜 경쟁력이 드러난다.",
+        "온디바이스 우선 AI 에이전트(그램 클로)는 토큰 비용과 프라이버시를 앞세운 차별화다. 클라우드 호출을 얼마나 줄이는지, 네트워크 없이 어디까지 실제로 동작하는지가 실사용 만족도를 가른다.",
+        "가격·CPU·GPU 전력이 아직 비어 있다. CES 2027(1월)에서 발표가 나오기 전에는 구매 판단을 미루는 게 안전하다. 14인치 950g OLED 모델은 경량 노트북 경쟁에 직접 영향을 줄 전망이다."
+      ],
+      "facts": [
+        {
+          "label": "발표",
+          "value": "LG전자 보도자료 2026-12-29 · CES 2027 공개 예정 · 블랙·화이트·실버·브론즈 4색"
+        },
+        {
+          "label": "그램 프로 17 (17Z90VR)",
+          "value": "RTX 5060 Laptop GPU · 17\" WQXGA+(2,880×1,800) IPS 터치·안티글레어·VRR·DCI-P3 99% · 90Wh · 1,570g(전 세대 1,739g)"
+        },
+        {
+          "label": "그램 프로 14 (14Z95V)",
+          "value": "950g(전 세대 1,120g) · 71Wh · 동급 최초 듀얼 팬 · OLED(WQXGA+ VRR 또는 WUXGA 60Hz)"
+        },
+        {
+          "label": "그램 프로 16",
+          "value": "OLED 500니트 · DCI-P3 100% · VRR 30~120Hz · 77Wh · 약 1,199g · 두께 12.9mm · 인텔/AMD 선택"
+        },
+        {
+          "label": "소프트웨어·가격",
+          "value": "그램 클로 · AI 그램 채팅 온디바이스 · 그램 노트 · 민감정보 필터·모니터링 모드·시큐어 록 · 가격·출시일 미공개"
+        }
+      ],
+      "sources": [
+        {
+          "name": "LG Electronics Newsroom — LG To Unveil LG gram Pro Lineup Led by World's Lightest 17-Inch Aerominum Laptop at CES 2027 (2026-12-29)",
+          "url": "https://www.lg.com/us/newsroom/media-entertainment/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-worlds-lightest-17-inch-aerominum-laptop-at-ces-2027"
+        },
+        {
+          "name": "Engadget — New LG Gram Pro laptops just dropped ahead of CES 2027 (2026-12-29)",
+          "url": "https://www.engadget.com/2358915/lg-just-unveiled-several/"
+        },
+        {
+          "name": "Tom's Hardware — LG teases 3.46-pound, 17-inch RTX 5060 laptop (2026-12-29)",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/lg-teases-the-worlds-lightest-3-46-pound-17-inch-rtx-5060-laptop-it-weighs-less-than-a-14-inch-razer-blade"
+        }
+      ],
+      "coupang": {
+        "heading": "그램 프로와 함께 쓰는 액세서리",
+        "items": [
+          {
+            "name": "노트북 거치대",
+            "blurb": "17인치 대화면 노트북을 눈높이에 맞춰 주는 각도 조절 거치대",
+            "keyword": "노트북 거치대",
+            "searchUrl": "https://www.coupang.com/np/search?q=%EB%85%B8%ED%8A%B8%EB%B6%81%20%EA%B1%B0%EC%B9%98%EB%8C%80",
+            "partnerUrl": null,
+            "partnerPending": true
+          },
+          {
+            "name": "USB-C 멀티 허브",
+            "blurb": "얇은 노트북의 포트를 넓혀 주는 HDMI·USB·PD 멀티 허브",
+            "keyword": "USB-C 멀티 허브",
+            "searchUrl": "https://www.coupang.com/np/search?q=USB-C%20%EB%A9%80%ED%8B%B0%20%ED%97%88%EB%B8%8C",
+            "partnerUrl": null,
+            "partnerPending": true
+          }
+        ]
+      },
+      "featured": false
+    },
     {
       "id": "claude-desktop-umber-finch-device-check",
       "category": "ai",
@@ -165,7 +729,7 @@
           }
         ]
       },
-      "featured": true
+      "featured": false
     },
     {
       "id": "ansible-galaxy-registry-breach",
