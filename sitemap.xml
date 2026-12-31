@@ -2,21 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/about.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/privacy.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=chatgpt-desktop-local-code-upload</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=grok-5-beta-launch</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=river-1-base-open-weight-model</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=whatsapp-mac-metadata-undermines-e2ee</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=samsung-odyssey-ces-2027-monitors</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://a1goldspoon-cpu.github.io/tech-pulse-kr/article.html?id=ladybird-windows-alpha</loc>
